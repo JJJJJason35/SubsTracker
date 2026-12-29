@@ -1,10 +1,10 @@
-name = "subscription-manager"
+name = "mysubtracker"
 main = "src/index.js"
 compatibility_date = "2024-09-23"
 compatibility_flags = ["nodejs_compat"]
 
 [env.production]
-name = "subscription-manager"
+name = "mysubtracker"
 
 [env.staging]
 name = "subscription-manager-staging"
